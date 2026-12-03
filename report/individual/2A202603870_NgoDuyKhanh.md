@@ -1,15 +1,15 @@
 # Báo cáo cá nhân — Lab 19
 
-Đổi tên thành MSSV_HoTen.md. Thay hướng dẫn bằng phần trình bày của bạn; không dùng AI viết thay báo cáo hoặc tạo kết quả.
+Bản chuẩn bị cho báo cáo cá nhân. Học viên bổ sung lớp, diễn giải kết quả, quyết định kỹ thuật, khó khăn và tự đánh giá trước khi nộp.
 
 ## 1. Thông tin
 
-- Họ và tên:
-- MSSV:
+- Họ và tên: Ngô Duy Khánh
+- MSSV: 2A202603870
 - Lớp:
-- Repo bài nộp:
-- Commit được nộp:
-- Python, hệ điều hành và phiên bản dependency thực tế:
+- Repo bài nộp: https://github.com/dkhanhdev/K5-L3L4-Track2-DAY19-NgoDuyKhanh-2A202603870-Lakehouse-AI-Data
+- Commit code được kiểm thử cục bộ: 786af99
+- Môi trường chạy log: Windows, Python 3.12.14, NumPy 2.0.2, pytest 8.4.2.
 
 ## 2. Tóm tắt cách làm
 
@@ -17,7 +17,7 @@ Mô tả cách ghim run manifest, đọc snapshot, xóa logic/vật lý và cậ
 
 ## 3. Kết quả và bằng chứng
 
-Dẫn đến code `../../lab/src/template.py` và log đã tạo trong `../../lab/results`. Không thay hướng dẫn bằng số mẫu của đề nếu chưa chạy ra kết quả đó.
+[Code M1–M5 và S1](../../lab/src/template.py) · [Manifest M1](../../lab/results/run_manifest.json) · [Log core](../../lab/results/pytest-core.txt) · [Log edge/FROZEN](../../lab/results/pytest-edge.txt) · [Log stretch](../../lab/results/pytest-stretch.txt)
 
 ### M1 — Time Travel và Run Manifest
 
@@ -52,6 +52,8 @@ Chọn một quyết định ảnh hưởng kết quả, giải thích đầu v�
 Ghi lỗi thực tế, cách tái hiện, sửa đổi và kiểm tra lại.
 
 ## 6. Tự đánh giá và sử dụng AI
+
+Codex đã triển khai TODO 1–7, chạy kiểm thử cục bộ, lưu log và chuẩn bị các liên kết bằng chứng. Học viên ghi thêm các bước đã tự kiểm chứng bên dưới.
 
 Đối chiếu từng CP với docs/RUBRIC.md, nêu phần chưa đạt. Ghi công cụ AI, mục đích sử dụng và việc bạn đã tự kiểm chứng.
 
