@@ -6,7 +6,7 @@ Bản chuẩn bị cho báo cáo cá nhân. Học viên bổ sung lớp, diễn 
 
 - Họ và tên: Ngô Duy Khánh
 - MSSV: 2A202603870
-- Lớp:
+- Lớp: K5-L3L4 Track2
 - Repo bài nộp: https://github.com/dkhanhdev/K5-L3L4-Track2-DAY19-NgoDuyKhanh-2A202603870-Lakehouse-AI-Data
 - Commit code được kiểm thử cục bộ: 786af99
 - Môi trường chạy log: Windows, Python 3.12.14, NumPy 2.0.2, pytest 8.4.2.
